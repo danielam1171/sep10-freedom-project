@@ -31,4 +31,4 @@ Topic: **medical**
 
 ## Part B: possible future technology-
 * my idea is to make an app where doctors or nurses can organize their schedules and maybe help with this issue 
-  
+
