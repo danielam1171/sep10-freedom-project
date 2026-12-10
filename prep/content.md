@@ -26,7 +26,9 @@ Topic: **medical**
 * video conferencing system 
 * nurse call and alert systems 
 * work applications 
-* computing devices 
+* computing devices
+* spinal hardware
+* rods and intramedullary nails 
 
 
 ## Part B: possible future technology-
