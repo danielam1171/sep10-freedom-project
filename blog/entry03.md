@@ -6,7 +6,7 @@ in part b I was able to brainstorm by searching for inspiration while also searc
 ### Engineering design process
 right now in my progress I am at planing 
 ### skill/skills 
-* I have improved on reading since usually I would just read  a whole article but now I can quickly scan
+* I have been improving on Problem decomposition so now I can try breaking a task into smaller pieces 
 * I have also been improving on embracing failure 
 
 
