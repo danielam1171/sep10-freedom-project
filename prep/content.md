@@ -33,6 +33,8 @@ Topic: **medical**
 
 ## Part B: possible future technology-
 * my idea is to make an app where doctors or nurses can organize their schedules and maybe help with this issue
+* my idea is to make a shot or pill that can help with people who do a lot of on hands work and develop carpal tunnel syndrome
+* 
 
   
   ![](image1.png)
