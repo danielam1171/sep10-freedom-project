@@ -1,7 +1,7 @@
 # Entry 3
 ##### 12/14/26
 
-### content
+### Content
 in part b I was able to brainstorm by searching for inspiration while also searching for any searching for any issues
 ### Engineering design process
 right now in my progress I am at planning 
