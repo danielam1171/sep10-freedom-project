@@ -2,9 +2,9 @@
 ##### 12/14/26
 
 ### Content-
-## brainstorming:
+# brainstorming:
 In part b I was able to brainstorm by searching for inspiration from anybody i knew who works in the medical field and looking for any issues in the medical field 
-## finalization:
+# finalization:
 after my research i organized all my ideas into how they are used categories 
 
 ### Engineering design process
