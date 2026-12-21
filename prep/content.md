@@ -36,16 +36,17 @@ Topic: **medical**
 * my idea is to make a shot or pill that can help with people who do a lot of on hands work and develop carpal tunnel syndrome
 * an idea for something to be put on a patient to track their health especially if they cant always go to have check ups 
 * an app to tell patients their meds or remind them
-* a patch to track where patients are 
+* a patch to track where patients are
+ * a patch for diabetes to track glucose
 * glasses to translate patients language
+* a hologram to show patients medical imagery
 * an AI to monitor any mistakes in medication
 * an AI to detect any conditions such as sepsis or heart failure
 * 3d printed human tissue to help burn victims or repair damaged body parts
-* a patch for diabetes to track glucose
 * a simulator that shows a persons body response to a drug
 * tumor identification system
-* 
-* 
+* surgical robot for any precise surgery
+* nerve bridge implant to help reconstruct damaged nerves 
 
   
   ![](image1.png)
